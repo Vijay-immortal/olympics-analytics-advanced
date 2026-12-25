@@ -1,0 +1,89 @@
+{
+  "data": "SIMULATED Olympic-style medal dataset \u2014 NOT official results; structure mirrors athlete-event data",
+  "medal_rows": 9600,
+  "years": [
+    1996,
+    2000,
+    2004,
+    2008,
+    2012,
+    2016,
+    2020,
+    2024
+  ],
+  "gini_by_year": {
+    "1996": 0.261,
+    "2000": 0.268,
+    "2004": 0.236,
+    "2008": 0.272,
+    "2012": 0.258,
+    "2016": 0.227,
+    "2020": 0.252,
+    "2024": 0.25
+  },
+  "top5_share_by_year": {
+    "1996": 0.524,
+    "2000": 0.532,
+    "2004": 0.497,
+    "2008": 0.538,
+    "2012": 0.519,
+    "2016": 0.482,
+    "2020": 0.525,
+    "2024": 0.518
+  },
+  "female_share_first_last": [
+    0.342,
+    0.49
+  ],
+  "host_effect_mean_lift_pp": 3.23,
+  "host_effect": [
+    {
+      "year": 1996,
+      "host": "USA",
+      "host_share": 0.169,
+      "avg_other_share": 0.138
+    },
+    {
+      "year": 2000,
+      "host": "AUS",
+      "host_share": 0.093,
+      "avg_other_share": 0.061
+    },
+    {
+      "year": 2004,
+      "host": "ESP",
+      "host_share": 0.068,
+      "avg_other_share": 0.041
+    },
+    {
+      "year": 2008,
+      "host": "CHN",
+      "host_share": 0.162,
+      "avg_other_share": 0.121
+    },
+    {
+      "year": 2012,
+      "host": "GBR",
+      "host_share": 0.13,
+      "avg_other_share": 0.087
+    },
+    {
+      "year": 2016,
+      "host": "BRA",
+      "host_share": 0.06,
+      "avg_other_share": 0.042
+    },
+    {
+      "year": 2020,
+      "host": "JPN",
+      "host_share": 0.1,
+      "avg_other_share": 0.073
+    },
+    {
+      "year": 2024,
+      "host": "FRA",
+      "host_share": 0.104,
+      "avg_other_share": 0.065
+    }
+  ]
+}
